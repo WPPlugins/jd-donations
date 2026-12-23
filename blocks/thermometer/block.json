@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jd-donations/thermometer",
+	"title": "Donation Thermometer",
+	"category": "widgets",
+	"icon": "chart-bar",
+	"description": "Shows a goal thermometer for one or more campaigns, with raised amount, goal, percent and a Donate button.",
+	"keywords": [ "donation", "goal", "progress", "campaign" ],
+	"textdomain": "jd-donations",
+	"attributes": {
+		"campaigns": { "type": "array", "items": { "type": "integer" }, "default": [] },
+		"showTitle": { "type": "boolean", "default": true },
+		"showStats": { "type": "boolean", "default": true },
+		"showButton": { "type": "boolean", "default": true },
+		"color": { "type": "string", "default": "#e63946" },
+		"color2": { "type": "string", "default": "#ff8a5b" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./editor.js",
+	"editorStyle": "jddn-thermometer",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jd-donations/donor-wall",
+	"title": "Donor Wall",
+	"category": "widgets",
+	"icon": "groups",
+	"description": "Recent donors of one campaign or of all campaigns. Anonymous donors appear as Anonymous.",
+	"keywords": [ "donation", "donors", "supporters", "campaign" ],
+	"textdomain": "jd-donations",
+	"attributes": {
+		"campaign": { "type": "integer", "default": 0 },
+		"limit": { "type": "integer", "default": 10 },
+		"showAmount": { "type": "boolean", "default": true },
+		"showComment": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "jddn-blocks-editor",
+	"editorStyle": "jddn-form",
+	"render": "file:./render.php"
+}

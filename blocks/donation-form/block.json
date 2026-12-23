@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jd-donations/donation-form",
+	"title": "Donation Form",
+	"category": "widgets",
+	"icon": "heart",
+	"description": "The donation form of a campaign: amounts, donor details and payment method.",
+	"keywords": [ "donation", "donate", "form", "campaign" ],
+	"textdomain": "jd-donations",
+	"attributes": {
+		"campaign": { "type": "integer", "default": 0 }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "jddn-blocks-editor",
+	"editorStyle": "jddn-form",
+	"render": "file:./render.php"
+}
